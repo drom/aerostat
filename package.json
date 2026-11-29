@@ -2,10 +2,14 @@
   "name": "aerostat-dl",
   "version": "1.6.0",
   "description": "Aerostat Radio podcast download tool",
-  "main": "index.js",
+  "main": "lib/index.js",
   "bin": {
     "aerostat-dl": "bin/download.js"
   },
+  "files": [
+    "bin",
+    "lib"
+  ],
   "scripts": {
     "test": "eslint bin lib"
   },
@@ -14,7 +18,13 @@
     "url": "git+https://github.com/drom/aerostat.git"
   },
   "keywords": [
-    "aerostat"
+    "aerostat",
+    "aerostatbg",
+    "аэростат",
+    "podcast",
+    "mp3",
+    "downloader",
+    "cli"
   ],
   "author": "Aliaksei Chapyzhenka",
   "license": "MIT",
